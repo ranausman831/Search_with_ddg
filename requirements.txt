@@ -1,0 +1,7 @@
+duckduckgo-search
+google-search-results
+python-dotenv
+jupyter
+langchain
+langchain-groq
+langgraph
